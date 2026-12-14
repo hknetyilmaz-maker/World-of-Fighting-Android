@@ -1,0 +1,14 @@
+WORLD OF FIGHTING - ANDROID PORT ILERLEME RAPORU
+Tarih: 14 Aralik 2026
+
+MEVCUT DURUM
+- Godot 4 Android prototipi ve dokunmatik dugmeler.
+- Oyuncu hareketi, yumruk, tekme, blok, raund sayaci ve basit CPU rakibi.
+- Bu ilk APK derlemesi prototipi paketler; orijinal oyunun tam portu degildir.
+
+ORIJINAL OYUN PORTU ICIN KALANLAR
+- Acknex MDL animasyon karelerini Godot mesh animasyonuna baglamak.
+- WMB arena dosyalarini cozmek.
+- WDL savas durum makinesini yeniden uygulamak.
+- Orijinal karakter, arena, menuler, sesler ve carpisma sistemini baglamak.
+- Android cihazda test etmek.
